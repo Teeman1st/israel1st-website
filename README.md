@@ -28,12 +28,12 @@ The “Beyond the Miles” section uses an empty running track photo by [Mikhail
 
 ## GitHub Pages hosting
 
-The approved public hosting destination is GitHub Pages at the project URL below. The source repository must be public because GitHub Free Pages is available for public repositories; the deployed site is public and must not be treated as private. The custom domain is not purchased or required.
+The site is live on GitHub Pages at the URL below, published from the public repository's `main` branch root. Both the repository and deployed site are public; do not treat them as private. No custom domain was purchased or required.
 
 - GitHub repository: https://github.com/Teeman1st/israel1st-website
-- GitHub Pages target: https://teeman1st.github.io/israel1st-website/
+- Live GitHub Pages site: https://teeman1st.github.io/israel1st-website/
 
-This is a static site, so publish the repository's `main` branch from the root (`/`) in repository **Settings → Pages**. After future edits, commit and push to `main`; GitHub Pages redeploys the updated files. See [GitHub's official publishing-source guide](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site) for the current interface. No build command or paid service is needed.
+This static site is deployed from `main` at the root (`/`) in repository **Settings → Pages**. For future edits, commit and push to `main`; GitHub Pages will redeploy the updated files. See [GitHub's official publishing-source guide](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site). No build command, paid service, or purchased domain is needed.
 
 The canonical link, Open Graph URL/image, Twitter image, `robots.txt`, and `sitemap.xml` use the GitHub Pages URL. If the repository or username changes, update all of these URLs together.
 
