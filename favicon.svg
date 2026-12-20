@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Israel1st monogram">
+  <rect width="64" height="64" fill="#090a0b"/>
+  <path d="M16 11h32v42H16z" fill="none" stroke="#c8a66a" stroke-width="1.5"/>
+  <path d="M31.5 20v24" stroke="#f2f0ea" stroke-width="2"/>
+  <text x="36" y="43" fill="#c8a66a" font-family="Georgia,serif" font-size="15" font-weight="bold">1</text>
+  <path d="M22 49h20" stroke="#c8a66a" stroke-width="1"/>
+</svg>

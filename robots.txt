@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://teeman1st.github.io/israel1st-website/sitemap.xml
