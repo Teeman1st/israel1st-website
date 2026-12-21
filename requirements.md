@@ -15,10 +15,12 @@ Build a polished, responsive personal website for Israel Toluwanimi Olanrewaju (
 - Education: Federal University of Technology, Akure (FUTA), Animal Health and Production, 400 Level, expected graduation 2028. Never imply the degree is complete.
 - Creative ventures: PsyLeverage and THE SOULARITY, using only supplied YouTube URLs and neutral editable descriptions.
 - Supplied contact links: email, LinkedIn, GitHub, Strava, and both YouTube channels.
+- Use the owner-supplied portrait, professionally edited without changing the owner's recognizable identity, in the public-facing site and source archive.
+- Include a recognizable FUTA campus image in the Education section with an accessible alt description and a visible source credit.
 
 ## Site structure
 
-One-page editorial site with working internal links for Home, About, Work, Projects, Beyond the Miles, Education, and Contact. The optional journal remains hidden until real articles exist. No unconfirmed client projects, performance claims, dates, testimonials, awards, photos of Israel, extra channel URLs, phone number, location, or street address.
+One-page editorial site with working internal links for Home, About, Work, Projects, Beyond the Miles, Education, and Contact. The optional journal remains hidden until real articles exist. No unconfirmed client projects, performance claims, dates, testimonials, awards, additional photos of Israel, extra channel URLs, phone number, location, or street address.
 
 ## Interaction and accessibility
 
@@ -41,4 +43,4 @@ One-page editorial site with working internal links for Home, About, Work, Proje
 
 ## Publication constraint
 
-Keep the project private and available only as a review preview. Do not publish publicly, purchase a domain, or incur paid hosting/service costs unless Israel explicitly approves the site and the publication action.
+Israel has explicitly approved public hosting on the existing free GitHub Pages site and public repository. Continue using that destination; do not purchase a domain or incur paid hosting/service costs.

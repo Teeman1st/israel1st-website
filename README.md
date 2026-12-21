@@ -22,9 +22,13 @@ Then visit `http://127.0.0.1:3000`. Stop the server with `Ctrl+C`. Opening `inde
 
 After edits, preview on a narrow phone and desktop, test the menu by keyboard and touch, verify external URLs, and confirm readability with reduced motion enabled.
 
-## Image source and replacement
+## Image sources, credits, and replacement
 
-The “Beyond the Miles” section uses an empty running track photo by [Mikhail K on Unsplash](https://unsplash.com/photos/a-running-track-at-night-with-a-bench-in-the-background-60YIcM2JAxw), identified by Unsplash as free to use under the Unsplash License. The page credits the photographer and source; the image is atmospheric and is not a photograph of Israel. To replace it, put an approved image at `assets/images/night-running-track.jpg` or update its `src`, `width`, `height`, and alt text in `index.html`. No portrait is required; the hero is intentionally typography-led.
+- `assets/images/israel-portrait-professional.png` is based on the photo supplied by Israel and edited at his request for a professional website portrait. The treatment adjusts the background, clothing, and lighting while preserving his recognizable identity. The edited image appears in the hero and in social-preview metadata; the unedited original is not included in this public source package. Replace it only with an owner-approved photo and update both portrait references in `index.html`.
+- `assets/images/futa-campus-entrance.jpg` shows the entrance to the Federal University of Technology, Akure. It is sourced from [Africa Tech Schools' FUTA profile](https://www.africatechschools.com/school/federal-university-of-technology-akure/), linked in the Education-section caption. The source page did not state a reuse license; keep the attribution or replace the image with a licensed/owner-provided asset if reuse permission is needed.
+- `assets/images/night-running-track.jpg` is an atmospheric running-track photo by [Mikhail K on Unsplash](https://unsplash.com/photos/a-running-track-at-night-with-a-bench-in-the-background-60YIcM2JAxw), identified by Unsplash as free to use under the Unsplash License. It is not a photograph of Israel.
+
+For replacements, update the relevant image `src`, intrinsic `width`/`height`, alt text, visible attribution when applicable, and Open Graph/Twitter image URLs in `index.html`.
 
 ## GitHub Pages hosting
 
@@ -53,7 +57,7 @@ favicon.svg       Israel1st favicon
 manus-routes.json One-page managed Preview route manifest
 robots.txt        Public crawling access and sitemap location
 sitemap.xml       GitHub Pages homepage sitemap
-assets/images/    Credited Unsplash running-track image
+assets/images/    Owner portrait, credited FUTA entrance image, and Unsplash running-track image
 architecture.md   Architecture and design system
 requirements.md   Product requirements and content constraints
 ```

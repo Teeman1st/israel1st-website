@@ -322,3 +322,28 @@ button { font: inherit; }
   *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
   html { scroll-behavior: auto; }
 }
+
+/* Personal portrait and FUTA campus photography */
+.hero-aside { width: min(100%, 350px); }
+.portrait-figure { width: min(100%, 330px); aspect-ratio: 4 / 5; margin: 25px auto 10px; overflow: hidden; border: 1px solid rgba(200,166,106,.35); background: var(--panel); }
+.portrait-figure img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: center 32%; }
+.education-entry { grid-template-columns: minmax(180px, 260px) minmax(0, 1fr) auto; }
+.education-image { margin: 0; }
+.education-image img { display: block; width: 100%; aspect-ratio: 577 / 369; object-fit: cover; border: 1px solid var(--line); }
+.education-image figcaption { margin-top: 7px; color: var(--subtle); font-size: 8px; line-height: 1.5; }
+.education-image figcaption a { color: var(--gold-light); text-decoration: underline; text-underline-offset: 2px; }
+@media (max-width: 900px) {
+  .hero-aside { width: min(100%, 280px); }
+  .portrait-figure { width: min(100%, 260px); }
+  .education-entry { grid-template-columns: minmax(150px, 220px) minmax(0, 1fr) auto; gap: 20px; }
+}
+@media (max-width: 680px) {
+  .hero-aside { position: static; justify-self: center; width: min(68vw, 270px); margin-top: 38px; opacity: 1; }
+  .hero-aside .hero-index { display: none; }
+  .portrait-figure { width: 100%; aspect-ratio: 4 / 4.6; margin: 0; }
+  .hero-aside-note { display: block; margin-top: 13px; font-size: 12px; }
+  .education-entry { grid-template-columns: minmax(0, 1fr); gap: 19px; }
+  .education-image { max-width: 100%; }
+  .education-status { grid-column: auto; }
+}
+@media (max-width: 370px) { .hero-aside { width: min(76vw, 240px); } }

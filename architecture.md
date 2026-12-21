@@ -77,9 +77,11 @@ A custom text-led “ISRAEL1ST” wordmark uses a distinctive raised `1ST` treat
 ├── assets/
 │   └── images/
 │       └── night-running-track.jpg
+│       ├── israel-portrait-professional.png
+│       └── futa-campus-entrance.jpg
 ├── README.md
 ├── requirements.md
 └── architecture.md
 ```
 
-The only photography is an empty running track used as an atmospheric illustration of the “Beyond the Miles” theme. It is not a photograph of Israel. Replace it with an owner-supplied original image when available; see README for steps.
+Photography includes the owner-supplied, professionally edited portrait in the hero, a credited FUTA entrance image in Education, and the atmospheric running-track photograph in “Beyond the Miles.” Keep their sources clear in the markup and README; never describe the running-track image as a photograph of Israel.
