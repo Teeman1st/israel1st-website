@@ -17,6 +17,7 @@ Then visit `http://127.0.0.1:3000`. Stop the server with `Ctrl+C`. Opening `inde
 - Edit biography, headings, professional descriptions, venture copy, education, and image alternative text in `index.html`. Copy is present in the initial HTML for search engines and visitors without JavaScript.
 - Edit public destinations in `content.js` under `siteLinks`; matching anchors in `index.html` use the data-link keys.
 - `app.js` updates the displayed copyright year and accessible mobile navigation.
+- Replace `israel-olanrewaju-cv.pdf` in the project root to update the Work-section CV download; keep the link and filename in `index.html` in sync.
 - `journalPosts` in `content.js` is intentionally empty. Add a journal section only when real, owner-approved posts exist.
 - Professional capability copy is in semantic HTML in `index.html`; change wording only when confirmed.
 
@@ -57,6 +58,7 @@ favicon.svg       Israel1st favicon
 manus-routes.json One-page managed Preview route manifest
 robots.txt        Public crawling access and sitemap location
 sitemap.xml       GitHub Pages homepage sitemap
+israel-olanrewaju-cv.pdf  Downloadable professional CV
 assets/images/    Owner portrait, credited FUTA entrance image, and Unsplash running-track image
 architecture.md   Architecture and design system
 requirements.md   Product requirements and content constraints

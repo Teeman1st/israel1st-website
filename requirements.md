@@ -12,11 +12,12 @@ Build a polished, responsive personal website for Israel Toluwanimi Olanrewaju (
 - Core ambitions: freedom, success, and legacy through meaningful things he builds.
 - Tech Faculty relationship: Independent Contractor, never employee or staff.
 - Work areas include QA/testing, digital research and AI-related evaluation, writing/language, business outreach, content creation, and developing HTML/CSS/JavaScript/Figma/Webflow skills. Do not invent proficiency levels or years.
-- Education: Federal University of Technology, Akure (FUTA), Animal Health and Production, 400 Level, expected graduation 2028. Never imply the degree is complete.
+- Education: Federal University of Technology, Akure (FUTA), Animal Production and Health, 400 Level, expected graduation 2028. Never imply the degree is complete.
 - Creative ventures: PsyLeverage and THE SOULARITY, using only supplied YouTube URLs and neutral editable descriptions.
 - Supplied contact links: email, LinkedIn, GitHub, Strava, and both YouTube channels.
 - Use the owner-supplied portrait, professionally edited without changing the owner's recognizable identity, in the public-facing site and source archive.
 - Include a recognizable FUTA campus image in the Education section with an accessible alt description and a visible source credit.
+- Provide a Work-section download link to a professionally edited CV PDF, based only on facts in the owner-supplied CV; do not invent achievements or qualifications.
 
 ## Site structure
 

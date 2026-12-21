@@ -323,6 +323,8 @@ button { font: inherit; }
   html { scroll-behavior: auto; }
 }
 
+.cv-download-wrap { margin: 30px 0 0; }
+
 /* Personal portrait and FUTA campus photography */
 .hero-aside { width: min(100%, 350px); }
 .portrait-figure { width: min(100%, 330px); aspect-ratio: 4 / 5; margin: 25px auto 10px; overflow: hidden; border: 1px solid rgba(200,166,106,.35); background: var(--panel); }
